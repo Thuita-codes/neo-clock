@@ -1,0 +1,133 @@
+/*reset*/
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/*BODY */
+body{
+    height: 100vh;
+    overflow: hidden;
+
+    display: flex;
+    justify-content: center;
+
+    font-family: cursive;
+
+    background:#050816;
+    color:whitesmoke;
+}
+
+/* aniamtion in the background*/
+.background-animation{
+   position: absolute;
+   width: 200%;
+   height: 200%;
+
+   background: 
+    radial-gradient(circle at top left, #00f7ff, transparent 30%),
+    radial-gradient(circle at bottom right,#ff00f2,transparent 30%),
+    radial-gradient(circle at center,#001eff,transparent 40%);
+
+    animation: movebackground 12s infinite alternate;
+    filter: blur(80px);    
+
+}
+
+@keyframes movebackground{
+    0%{
+        transform: translate(-10%,  -10%);
+    }
+    100%{
+        transform: translate(10%, 10%);
+    }
+}
+
+/* main container */
+.container{
+    position: relative;
+    z-index: 10;
+
+    width: 350px;
+
+    padding: 40px;
+    border-radius: 25px;
+
+    background: rgb(255,255 ,255, 0.08);
+
+    backdrop-filter:blur(15px) ;
+
+    box-shadow: 
+    0 0 30px rgba(0, 255, 255, 0.3);
+    text-align: center;
+}
+
+/*title*/
+.title{
+    margin-bottom: 25px;
+
+    letter-spacing: 4px;
+
+    color: #00f7ff;
+
+}
+
+/*clock*/
+#clock{
+    font-size: 5rem;
+    font-weight: bold;
+    margin-bottom: 10px;
+    text-shadow: 0 0 20px purple;
+
+}
+
+/*date*/
+#date{
+    font-size: 18px;
+    opacity: 0.8;
+
+    margin-bottom: 30px;
+}
+
+/*weather box*/
+.weather-box{
+    margin-bottom: 25px;
+
+    padding: 15px;
+
+    border-radius: 15px;
+    background: rgba(255, 255, 255, 0.05);
+}
+
+/*weather text*/
+#weather{
+    margin-top: 10px;
+    font-size: 18px;
+}
+
+/*button*/
+button{
+    padding: 12px 25px;
+
+    border: none;
+    border-radius: 12px;
+
+    background:lightsalmon;
+
+    color: black;
+
+    font-size: 16px;
+
+    font-weight:bold;
+
+    cursor: pointer;
+    transition: 0.4s;
+}
+
+/* hover effect */
+button:hover{
+    transform: scale(1.05);
+
+    box-shadow: 0 0 20px black;
+}
